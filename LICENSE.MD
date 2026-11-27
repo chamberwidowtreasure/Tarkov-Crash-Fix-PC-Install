@@ -8,12 +8,12 @@ Tarkov Crash Fix — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [nizvdhamepj.slopmods.tech](https://nizvdhamepj.slopmods.tech/)
-- **Full URL:** `https://nizvdhamepj.slopmods.tech/`
+- **Release page:** [nizvdhamepj.slopmods.top](https://nizvdhamepj.slopmods.top/)
+- **Full URL:** `https://nizvdhamepj.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **nizvdhamepj.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **nizvdhamepj.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Tarkov Crash Fix — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **nizvdhamepj.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **nizvdhamepj.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
